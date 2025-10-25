@@ -1,0 +1,26 @@
+{
+  "cSpell.words": [
+    "attributevalue",
+    "Debugf",
+    "dynamodbattribute",
+    "errorhandler",
+    "gomock",
+    "Infof",
+    "Infoln",
+    "jackc",
+    "logrus",
+    "logx",
+    "markbates",
+    "pgtype",
+    "sirupsen",
+    "sqlc",
+    "Timestamptz",
+    "Usecase",
+    "usecases",
+    "Warnf"
+  ],
+  "go.testEnvVars": {
+    "GIN_MODE": "test"
+  },
+  "kiroAgent.configureMCP": "Disabled"
+}
